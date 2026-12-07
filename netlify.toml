@@ -1,0 +1,7 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/"
+  to = "/jualrumputlaut_indonesia_supplier_distributor_rumput_laut.html"
+  status = 200
