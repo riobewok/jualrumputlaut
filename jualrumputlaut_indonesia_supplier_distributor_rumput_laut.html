@@ -1,0 +1,1045 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JualRumputLaut.com | Supplier & Eksportir Rumput Laut Indonesia</title>
+
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+<!-- Font Awesome Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<!-- Google Fonts: Plus Jakarta Sans -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+        },
+        colors: {
+          ocean: {
+            950: '#071620',
+            900: '#0f2b3c',
+            800: '#163d54',
+            700: '#1e516f',
+            600: '#28688e',
+          },
+          seaweed: {
+            400: '#4caf50',
+            500: '#2e7d32',
+            600: '#1b5e20',
+            700: '#144617',
+          },
+          tealSea: {
+            400: '#26a69a',
+            500: '#00897b',
+            600: '#00695c',
+          },
+          sand: '#f7f9f7',
+          accentWa: '#25d366'
+        }
+      }
+    }
+  }
+</script>
+
+<style>
+  body {
+    background-color: #071620;
+    color: #e2e8f0;
+  }
+  
+  .glass-header {
+    background: rgba(15, 43, 60, 0.88);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+  }
+  
+  .glass-card {
+    background: rgba(22, 61, 84, 0.6);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(46, 125, 50, 0.25);
+  }
+  
+  .glass-card:hover {
+    border-color: rgba(38, 166, 154, 0.5);
+    box-shadow: 0 10px 30px -10px rgba(0, 137, 123, 0.3);
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #071620;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #1e516f;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #4caf50;
+  }
+
+  /* Shimmer Text */
+  @keyframes shimmer {
+    0% { background-position: -200% 0; }
+    100% { background-position: 200% 0; }
+  }
+  .shimmer-text {
+    background: linear-gradient(90deg, #4caf50 0%, #a5d6a7 50%, #4caf50 100%);
+    background-size: 200% auto;
+    color: transparent;
+    -webkit-background-clip: text;
+    animation: shimmer 4s linear infinite;
+  }
+</style>
+</head>
+<body class="font-sans antialiased selection:bg-seaweed-500 selection:text-white pb-20 md:pb-8">
+
+<!-- Announcement Bar Top -->
+<div class="bg-gradient-to-r from-seaweed-700 via-seaweed-500 to-tealSea-600 text-white text-[11px] sm:text-xs font-semibold py-2 px-4 text-center tracking-wide flex items-center justify-center gap-2 shadow-md">
+  <i class="fa-solid fa-ship"></i>
+  <span>SUPPLIER TANGAN PERTAMA: Siap Suplai Pabrik, Ekspor (FOB/CIF), & Retail Eceran • Kadar Air Terkontrol (<35%)</span>
+</div>
+
+<!-- Sticky Navbar -->
+<header class="sticky top-0 z-40 w-full glass-header border-b border-ocean-800 transition-all">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
+    
+    <!-- Logo -->
+    <a href="#" class="flex items-center gap-3 group">
+      <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-seaweed-400 to-tealSea-500 flex items-center justify-center text-white font-black text-xl shadow-lg shadow-seaweed-500/30 group-hover:scale-105 transition-transform">
+        <i class="fa-solid fa-water"></i>
+      </div>
+      <div>
+        <span class="text-lg sm:text-xl font-extrabold tracking-tight text-white block leading-none">
+          JualRumputLaut<span class="text-seaweed-400">.com</span>
+        </span>
+        <span class="text-[10px] text-tealSea-400 font-medium tracking-wider uppercase">Indonesia Seaweed Supplier</span>
+      </div>
+    </a>
+
+    <!-- Search Bar Desktop -->
+    <div class="hidden md:flex flex-1 max-w-md relative">
+      <input type="text" id="search-input" onkeyup="filterProduk()" placeholder="Cari Eucheuma Cottonii, Gracilaria, Tepung Agar..." 
+             class="w-full pl-10 pr-4 py-2.5 bg-ocean-950/80 border border-ocean-700 rounded-xl text-xs text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-seaweed-400 transition-all">
+      <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-3.5 text-gray-400 text-xs"></i>
+    </div>
+
+    <!-- Actions -->
+    <div class="flex items-center gap-3">
+      <!-- WA Direct CS Button -->
+      <a href="https://wa.me/6281385485002?text=Halo%20JualRumputLaut.com,%20saya%20ingin%20konsultasi%20kebutuhan%20rumput%20laut" target="_blank" class="hidden sm:flex items-center gap-2 px-3.5 py-2 text-xs font-semibold text-white bg-ocean-800 hover:bg-ocean-700 border border-ocean-600 rounded-xl transition">
+        <i class="fa-brands fa-whatsapp text-sm text-accentWa"></i>
+        <span>Konsultasi WA</span>
+      </a>
+
+      <!-- Cart Button -->
+      <button onclick="toggleCartDrawer()" class="relative px-4 py-2.5 bg-gradient-to-r from-seaweed-500 to-tealSea-500 hover:from-seaweed-400 hover:to-tealSea-400 text-white font-bold text-xs rounded-xl flex items-center gap-2 shadow-lg shadow-seaweed-500/20 transition active:scale-95">
+        <i class="fa-solid fa-cart-shopping text-sm"></i>
+        <span class="hidden sm:inline">Keranjang</span>
+        <span id="cart-badge" class="bg-ocean-950 text-seaweed-400 text-[11px] font-black w-5 h-5 rounded-full flex items-center justify-center">0</span>
+      </button>
+    </div>
+
+  </div>
+
+  <!-- Mobile Search Bar -->
+  <div class="px-4 pb-3 md:hidden">
+    <div class="relative w-full">
+      <input type="text" id="search-input-mobile" onkeyup="filterProdukMobile()" placeholder="Cari produk rumput laut..." 
+             class="w-full pl-9 pr-4 py-2 bg-ocean-950 border border-ocean-700 rounded-xl text-xs text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-seaweed-400">
+      <i class="fa-solid fa-magnifying-glass absolute left-3 top-2.5 text-gray-400 text-xs"></i>
+    </div>
+  </div>
+</header>
+
+<main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6">
+
+  <!-- Hero Banner -->
+  <section class="relative rounded-3xl overflow-hidden glass-card p-6 sm:p-10 lg:p-12 mb-10 border border-seaweed-500/30 shadow-2xl">
+    <div class="absolute -right-20 -bottom-20 w-96 h-96 bg-seaweed-500/10 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="relative z-10 max-w-3xl">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-seaweed-500/20 border border-seaweed-400/30 text-seaweed-400 text-xs font-semibold mb-4 backdrop-blur-md">
+        <i class="fa-solid fa-certificate"></i>
+        <span>Mutu Ekspor Grade A • Sertifikat Halal & COA Lengkap</span>
+      </div>
+      
+      <h1 class="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight mb-4">
+        Supplier & Distributor Rumput Laut Indonesia Terpercaya
+      </h1>
+      
+      <p class="text-gray-300 text-xs sm:text-sm lg:text-base leading-relaxed mb-6">
+        Melayani pembelian **Partai Besar (Tonase B2B)** untuk industri karagenan/agar-agar/pupuk, hingga **Eceran (B2C)** untuk bahan olahan kuliner & konsumsi pribadi. Direct dari petani pesisir Indonesia.
+      </p>
+
+      <div class="flex flex-wrap items-center gap-3">
+        <a href="#katalog-section" class="px-5 py-3 bg-gradient-to-r from-seaweed-500 to-tealSea-500 hover:from-seaweed-400 hover:to-tealSea-400 text-white font-bold text-xs rounded-xl shadow-lg transition flex items-center gap-2">
+          <i class="fa-solid fa-leaf"></i>
+          <span>Lihat Katalog Produk</span>
+        </a>
+        <a href="https://wa.me/6281385485002?text=Halo,%20saya%20butuh%20penawaran%20harga%20grosir%20rumput%20laut%20B2B" target="_blank" class="px-5 py-3 bg-ocean-800 hover:bg-ocean-700 text-white border border-ocean-600 font-bold text-xs rounded-xl transition flex items-center gap-2">
+          <i class="fa-brands fa-whatsapp text-accentWa text-sm"></i>
+          <span>Minta Penawaran B2B (Tonase)</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-8 pt-6 border-t border-ocean-800 text-xs font-medium text-gray-300">
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-droplet-slash text-seaweed-400"></i>
+          <span>Kadar Air < 35%</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-box-open text-seaweed-400"></i>
+          <span>Bisa Ecer & Karungan</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-file-contract text-seaweed-400"></i>
+          <span>COA & Lab Test</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-truck-fast text-seaweed-400"></i>
+          <span>Kirim Seluruh Indo</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Category Filter Chips -->
+  <section class="mb-8">
+    <div class="flex items-center gap-2.5 overflow-x-auto pb-2 no-scrollbar" id="category-chips">
+      <!-- Rendered via JS -->
+    </div>
+  </section>
+
+  <!-- Catalog Section Header -->
+  <div id="katalog-section" class="flex items-center justify-between mb-6">
+    <div>
+      <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight" id="catalog-title">Pilihan Rumput Laut & Turunannya</h2>
+      <p class="text-xs text-gray-400 mt-1" id="product-count">Menampilkan produk berkualitas tinggi</p>
+    </div>
+    
+    <div class="hidden sm:flex items-center gap-2 text-xs text-seaweed-400 font-semibold bg-ocean-900 px-3 py-1.5 rounded-lg border border-ocean-800">
+      <i class="fa-solid fa-shield-halal"></i>
+      <span>Stok Siap Kirim Hari Ini</span>
+    </div>
+  </div>
+
+  <!-- Product Grid -->
+  <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-16" id="daftar-produk">
+    <!-- Rendered via JS -->
+  </section>
+
+  <!-- Spec Breakdown & B2B Calculator Section -->
+  <section class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-16">
+    
+    <!-- Specs Table -->
+    <div class="lg:col-span-2 glass-card p-6 rounded-2xl">
+      <div class="flex items-center gap-3 mb-4">
+        <div class="w-10 h-10 rounded-xl bg-seaweed-500/20 text-seaweed-400 flex items-center justify-center text-lg font-bold">
+          <i class="fa-solid fa-[#1b5e20] fa-list-check"></i>
+        </div>
+        <div>
+          <h3 class="text-base font-bold text-white">Standar Spesifikasi Kualitas Ekspor</h3>
+          <p class="text-xs text-gray-400">Parameter fisik & mutu rumput laut kering kami</p>
+        </div>
+      </div>
+
+      <div class="overflow-x-auto">
+        <table class="w-full text-xs text-left text-gray-300">
+          <thead class="bg-ocean-950 text-seaweed-400 uppercase font-bold text-[10px]">
+            <tr>
+              <th class="py-3 px-4 rounded-l-lg">Jenis Rumput Laut</th>
+              <th class="py-3 px-4">Kadar Air (Moisture)</th>
+              <th class="py-3 px-4">Impurity (Kotoran)</th>
+              <th class="py-3 px-4 rounded-r-lg">Pengeringan</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-ocean-800/60">
+            <tr>
+              <td class="py-3 px-4 font-bold text-white">Eucheuma Cottonii Grade A</td>
+              <td class="py-3 px-4 text-emerald-400 font-semibold">32% - 35% Max</td>
+              <td class="py-3 px-4">< 3% (Bersih dari pasir)</td>
+              <td class="py-3 px-4">Sun-Dried Alami</td>
+            </tr>
+            <tr>
+              <td class="py-3 px-4 font-bold text-white">Eucheuma Spinosum Super</td>
+              <td class="py-3 px-4 text-emerald-400 font-semibold">33% - 36% Max</td>
+              <td class="py-3 px-4">< 4%</td>
+              <td class="py-3 px-4">Sun-Dried Alami</td>
+            </tr>
+            <tr>
+              <td class="py-3 px-4 font-bold text-white">Gracilaria Murni (Bahan Agar)</td>
+              <td class="py-3 px-4 text-emerald-400 font-semibold">18% - 22% Max</td>
+              <td class="py-3 px-4">< 2%</td>
+              <td class="py-3 px-4">Sun-Dried / Machine Cleaned</td>
+            </tr>
+            <tr>
+              <td class="py-3 px-4 font-bold text-white">Tepung Rumput Laut / Agar Powder</td>
+              <td class="py-3 px-4 text-emerald-400 font-semibold">< 10% (Kering Halus)</td>
+              <td class="py-3 px-4">0% (Food Grade 100 Mesh)</td>
+              <td class="py-3 px-4">Industrial Oven Spray</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- B2B Estimator Box -->
+    <div class="glass-card p-6 rounded-2xl flex flex-col justify-between">
+      <div>
+        <div class="flex items-center gap-2 text-seaweed-400 font-bold text-xs mb-2">
+          <i class="fa-solid fa-calculator"></i>
+          <span>Kalkulator Order Tonase (B2B)</span>
+        </div>
+        <h4 class="text-base font-bold text-white mb-2">Hitung Estimasi Kebutuhan Industri</h4>
+        <p class="text-xs text-gray-400 mb-4 leading-relaxed">
+          Punya kebutuhan pasokan rutin untuk pabrik/ekspor? Hitung harga khusus partai besar di sini.
+        </p>
+
+        <div class="space-y-3">
+          <div>
+            <label class="block text-[11px] font-semibold text-gray-300 mb-1">Pilih Jenis Produk</label>
+            <select id="calc-produk" class="w-full bg-ocean-950 border border-ocean-700 rounded-xl p-2.5 text-xs text-white focus:ring-2 focus:ring-seaweed-400 focus:outline-none">
+              <option value="25000">Eucheuma Cottonii Kering (Rp25.000/kg)</option>
+              <option value="22000">Eucheuma Spinosum Kering (Rp22.000/kg)</option>
+              <option value="35000">Gracilaria Raw Material (Rp35.000/kg)</option>
+              <option value="85000">Tepung Agar Food Grade (Rp85.000/kg)</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-[11px] font-semibold text-gray-300 mb-1">Jumlah Tonase (dalam Kilogram / Kg)</label>
+            <input type="number" id="calc-qty" value="1000" min="100" step="100" oninput="hitungB2B()" class="w-full bg-ocean-950 border border-ocean-700 rounded-xl p-2.5 text-xs text-white focus:ring-2 focus:ring-seaweed-400 focus:outline-none">
+          </div>
+
+          <div class="p-3 bg-ocean-950/80 rounded-xl border border-ocean-800">
+            <div class="flex justify-between text-xs text-gray-400 mb-1">
+              <span>Diskon Partai Besar:</span>
+              <span class="text-emerald-400 font-bold" id="calc-diskon">Diskon 10% (Tonase)</span>
+            </div>
+            <div class="flex justify-between text-sm font-bold text-white">
+              <span>Estimasi Total:</span>
+              <span class="text-seaweed-400 font-extrabold text-base" id="calc-total">Rp22.500.000</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button onclick="pesanB2BViaWA()" class="mt-4 w-full py-2.5 bg-accentWa hover:bg-emerald-600 text-ocean-950 font-extrabold text-xs rounded-xl shadow transition flex items-center justify-center gap-2">
+        <i class="fa-brands fa-whatsapp text-base"></i>
+        <span>Minta Kontrak Suplai via WA</span>
+      </button>
+    </div>
+
+  </section>
+
+  <!-- Client Testimonials & Trust -->
+  <section class="mb-16">
+    <div class="text-center max-w-xl mx-auto mb-8">
+      <h3 class="text-xl sm:text-2xl font-bold text-white">Dipercaya Oleh Pabrik & Mitra Usaha</h3>
+      <p class="text-xs text-gray-400 mt-1">Pengalaman menyuplai kebutuhan rumput laut olahan dan kering ke berbagai daerah</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="glass-card p-5 rounded-2xl">
+        <div class="flex items-center gap-1 text-amber-400 text-xs mb-3">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        </div>
+        <p class="text-xs text-gray-300 leading-relaxed mb-4">
+          "Kadar air konsisten di bawah 35%, pengiriman 5 ton ke pabrik kami di Jawa Timur tepat waktu. Respon penjual via WA sangat pro-aktif."
+        </p>
+        <div class="flex items-center gap-3 pt-3 border-t border-ocean-800">
+          <div class="w-8 h-8 rounded-full bg-seaweed-500/20 text-seaweed-400 font-bold flex items-center justify-center text-xs">PT</div>
+          <div>
+            <h5 class="text-xs font-bold text-white">PT. Agro Karagenan Indonesia</h5>
+            <span class="text-[10px] text-tealSea-400"><i class="fa-solid fa-circle-check"></i> Mitra Kontrak Suplai</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="glass-card p-5 rounded-2xl">
+        <div class="flex items-center gap-1 text-amber-400 text-xs mb-3">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        </div>
+        <p class="text-xs text-gray-300 leading-relaxed mb-4">
+          "Saya beli eceran rumput laut kering Cottonii buat bikin es buah dan minuman di resto. Kualitasnya bersih banget, nggak amis berlebihan."
+        </p>
+        <div class="flex items-center gap-3 pt-3 border-t border-ocean-800">
+          <div class="w-8 h-8 rounded-full bg-seaweed-500/20 text-seaweed-400 font-bold flex items-center justify-center text-xs">H</div>
+          <div>
+            <h5 class="text-xs font-bold text-white">Hj. Maryam (Usaha Kuliner)</h5>
+            <span class="text-[10px] text-tealSea-400"><i class="fa-solid fa-circle-check"></i> Pembeli Eceran</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="glass-card p-5 rounded-2xl">
+        <div class="flex items-center gap-1 text-amber-400 text-xs mb-3">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        </div>
+        <p class="text-xs text-gray-300 leading-relaxed mb-4">
+          "Pupuk organik cair rumput lautnya sangat bagus buat tanaman cabai dan hidroponik saya. Hasil panen jadi lebih berbobot!"
+        </p>
+        <div class="flex items-center gap-3 pt-3 border-t border-ocean-800">
+          <div class="w-8 h-8 rounded-full bg-seaweed-500/20 text-seaweed-400 font-bold flex items-center justify-center text-xs">K</div>
+          <div>
+            <h5 class="text-xs font-bold text-white">Kelompok Tani Subur</h5>
+            <span class="text-[10px] text-tealSea-400"><i class="fa-solid fa-circle-check"></i> Pengguna Pupuk POC</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Accordion -->
+  <section class="max-w-3xl mx-auto mb-16">
+    <h3 class="text-xl sm:text-2xl font-bold text-white text-center mb-6">Pertanyaan Umum (FAQ)</h3>
+    <div class="space-y-3" id="faq-container">
+      <!-- Rendered via JS -->
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="bg-ocean-950 border-t border-ocean-800 text-gray-400 text-xs py-8 px-4 sm:px-8">
+  <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+    <div>
+      <span class="text-base font-bold text-white">JualRumputLaut.com</span>
+      <p class="text-gray-500 text-[11px] mt-1">Pemasok Rumput Laut Kering & Olahan Terpercaya Indonesia.</p>
+    </div>
+    <div class="flex items-center gap-4 text-gray-400">
+      <a href="https://wa.me/6281385485002" target="_blank" class="hover:text-seaweed-400 transition">Hubungi WA 081385485002</a>
+      <span>•</span>
+      <a href="#katalog-section" class="hover:text-seaweed-400 transition">Katalog Produk</a>
+    </div>
+    <div class="text-gray-500 text-[11px]">
+      © 2026 JualRumputLaut.com. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<!-- Mobile Floating Cart Bar -->
+<div id="mobile-cart-bar" class="fixed bottom-0 left-0 right-0 z-30 bg-ocean-900/95 backdrop-blur-md p-4 border-t border-ocean-800 flex items-center justify-between sm:hidden transition-transform duration-300 translate-y-full shadow-2xl">
+  <div class="flex items-center gap-3">
+    <div class="relative">
+      <i class="fa-solid fa-cart-shopping text-seaweed-400 text-xl"></i>
+      <span id="mobile-bar-badge" class="absolute -top-2 -right-2 bg-seaweed-500 text-white font-black text-[10px] w-4 h-4 rounded-full flex items-center justify-center">0</span>
+    </div>
+    <div>
+      <div class="text-[10px] text-gray-400">Total Keranjang</div>
+      <div class="text-sm font-extrabold text-seaweed-400" id="mobile-bar-total">Rp0</div>
+    </div>
+  </div>
+  <button onclick="toggleCartDrawer()" class="px-4 py-2 bg-gradient-to-r from-seaweed-500 to-tealSea-500 text-white font-extrabold text-xs rounded-xl flex items-center gap-1.5 shadow">
+    <span>Lihat Pesanan</span>
+    <i class="fa-solid fa-chevron-right text-[10px]"></i>
+  </button>
+</div>
+
+<!-- Cart Drawer Backdrop -->
+<div id="cart-backdrop" onclick="toggleCartDrawer()" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 opacity-0 pointer-events-none transition-opacity duration-300"></div>
+
+<!-- Cart Drawer -->
+<aside id="cart-drawer" class="fixed top-0 right-0 bottom-0 z-50 w-full sm:w-[480px] bg-ocean-900 border-l border-ocean-800 shadow-2xl flex flex-col transform translate-x-full transition-transform duration-300 ease-out">
+  
+  <!-- Drawer Header -->
+  <div class="p-5 bg-ocean-950 text-white flex items-center justify-between border-b border-ocean-800">
+    <div class="flex items-center gap-3">
+      <div class="w-9 h-9 rounded-xl bg-seaweed-500/20 text-seaweed-400 border border-seaweed-500/30 flex items-center justify-center">
+        <i class="fa-solid fa-cart-flatbed"></i>
+      </div>
+      <div>
+        <h3 class="font-bold text-sm text-white">Keranjang Belanja</h3>
+        <p class="text-[11px] text-gray-400" id="drawer-item-count">0 item dipilih</p>
+      </div>
+    </div>
+    <button onclick="toggleCartDrawer()" class="w-8 h-8 rounded-full bg-ocean-800 text-gray-400 hover:text-white flex items-center justify-center transition">
+      <i class="fa-solid fa-xmark text-lg"></i>
+    </button>
+  </div>
+
+  <!-- Drawer Body -->
+  <div class="flex-1 overflow-y-auto p-5 space-y-6">
+    
+    <!-- Items List -->
+    <div>
+      <h4 class="text-[11px] font-bold uppercase tracking-wider text-gray-400 mb-3">Daftar Item Rumput Laut</h4>
+      <div id="isi-keranjang" class="space-y-3">
+        <!-- Rendered via JS -->
+      </div>
+    </div>
+
+    <!-- Checkout Form -->
+    <div class="border-t border-ocean-800 pt-5">
+      <h4 class="text-[11px] font-bold uppercase tracking-wider text-gray-400 mb-3">Data Pemesan & Pengiriman</h4>
+      
+      <div class="space-y-3">
+        <div>
+          <label class="block text-xs font-semibold text-gray-300 mb-1">Nama Pemesan / PT / CV *</label>
+          <input type="text" id="nama" placeholder="Contoh: Pak Hendra / PT. Sehat Sentosa" class="w-full px-3 py-2 text-xs bg-ocean-950 border border-ocean-700 rounded-xl text-white placeholder-gray-500 focus:ring-2 focus:ring-seaweed-400 focus:outline-none">
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-gray-300 mb-1">Nomor WhatsApp Aktif *</label>
+          <input type="tel" id="telepon" placeholder="Contoh: 081234567890" class="w-full px-3 py-2 text-xs bg-ocean-950 border border-ocean-700 rounded-xl text-white placeholder-gray-500 focus:ring-2 focus:ring-seaweed-400 focus:outline-none">
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-gray-300 mb-1">Kategori Pembeli *</label>
+          <select id="jenis-pembeli" class="w-full px-2.5 py-2 text-xs bg-ocean-950 border border-ocean-700 rounded-xl text-white focus:ring-2 focus:ring-seaweed-400 focus:outline-none">
+            <option value="B2B - Industri / Pabrik">B2B - Industri / Fabrikasi Karagenan</option>
+            <option value="B2B - Pedagang / Eksportir">B2B - Pedagang Grosir / Eksportir</option>
+            <option value="B2C - Konsumsi / UMKM Kuliner">B2C - Eceran Konsumsi / Resto / UMKM</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-gray-300 mb-1">Alamat Pengiriman Lengkap *</label>
+          <textarea id="alamat" rows="2" placeholder="Nama Jalan, Kota, Provinsi, Kode Pos" class="w-full p-2.5 text-xs bg-ocean-950 border border-ocean-700 rounded-xl text-white placeholder-gray-500 focus:ring-2 focus:ring-seaweed-400 focus:outline-none"></textarea>
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-gray-300 mb-1">Pilihan Ekspedisi / Cargo</label>
+          <select id="metode-pengiriman" class="w-full px-2.5 py-2 text-xs bg-ocean-950 border border-ocean-700 rounded-xl text-white focus:ring-2 focus:ring-seaweed-400 focus:outline-none">
+            <option value="Cargo Darat / Laut (Untuk Partai Besar)">Cargo Darat / Laut (Trucking/Container B2B)</option>
+            <option value="JNE Trucking (JTR) / Dacota Cargo">Dacota Cargo / JTR (Hemat Karungan)</option>
+            <option value="J&T / Sicepat / JNE Reguler">J&T / JNE / Sicepat (Paket Reguler Eceran)</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Drawer Footer -->
+  <div class="p-5 bg-ocean-950 border-t border-ocean-800 space-y-3">
+    <div class="flex justify-between items-center">
+      <span class="text-xs font-semibold text-gray-400">Total Tagihan</span>
+      <span class="text-lg font-black text-seaweed-400" id="drawer-total">Rp0</span>
+    </div>
+
+    <button onclick="pesanWA()" class="w-full py-3 bg-accentWa hover:bg-emerald-600 text-ocean-950 font-extrabold text-xs rounded-xl shadow-lg transition flex items-center justify-center gap-2 active:scale-95">
+      <i class="fa-brands fa-whatsapp text-lg"></i>
+      <span>Kirim Pesanan via WhatsApp (081385485002)</span>
+    </button>
+  </div>
+
+</aside>
+
+<!-- Product Detail Modal -->
+<div id="modal-detail" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md opacity-0 pointer-events-none transition-opacity duration-300 flex items-center justify-center p-4">
+  <div class="bg-ocean-900 border border-ocean-700 rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl transform scale-95 transition-transform duration-300 max-h-[90vh] flex flex-col" id="modal-detail-content">
+    <!-- Rendered via JS -->
+  </div>
+</div>
+
+<!-- Toast -->
+<div id="toast" class="fixed bottom-6 right-6 z-50 bg-ocean-800 text-white border border-seaweed-500/40 px-4 py-3 rounded-xl shadow-2xl flex items-center gap-3 translate-y-20 opacity-0 transition-all duration-300">
+  <i class="fa-solid fa-circle-check text-seaweed-400 text-base"></i>
+  <span id="toast-message" class="text-xs font-semibold">Item berhasil masuk keranjang</span>
+</div>
+
+<script>
+  // TARGET WHATSAPP: 081385485002 -> 6281385485002
+  const NOMOR_WA = "6281385485002";
+
+  // Catalog Products (Seaweed Raw & Processed)
+  const produk = [
+    {
+      id: 0,
+      nama: "Eucheuma Cottonii Grade A (Rumput Laut Kering)",
+      kategori: "Bahan Baku Kering",
+      harga: 25000,
+      hargaCoret: 30000,
+      badge: "Best B2B",
+      rating: "4.9",
+      terjual: "12 Ton+",
+      satuan: "per Kg",
+      foto: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=600&auto=format&fit=crop&q=80",
+      deskripsi: "Rumput laut Eucheuma Cottonii kualitas super mutu ekspor. Dikeringkan sinar matahari alami dengan kadar air terkontrol (<35%). Utama digunakan sebagai bahan karagenan industri pangan.",
+      spesifikasi: ["Kadar Air: 32% - 35%", "Impurity: < 3%", "Warna: Kecokelatan Alami / Asin", "Asal: Pesisir Sulawesi & NTT"]
+    },
+    {
+      id: 1,
+      nama: "Eucheuma Spinosum Dry Seaweed",
+      kategori: "Bahan Baku Kering",
+      harga: 22000,
+      hargaCoret: 27000,
+      badge: "Stok Melimpah",
+      rating: "4.8",
+      terjual: "8 Ton+",
+      satuan: "per Kg",
+      foto: "https://images.unsplash.com/photo-1534447677768-be436bb09401?w=600&auto=format&fit=crop&q=80",
+      deskripsi: "Rumput laut Spinosum bertekstur lebih halus, bagus untuk ekstraksi iota-carrageenan serta campuran pupuk cair pertanian.",
+      spesifikasi: ["Kadar Air: 33% - 36%", "Impurity: < 4%", "Metode: Sun-dried", "Kemasan: Karung 50kg / Ecer"]
+    },
+    {
+      id: 2,
+      nama: "Gracilaria Raw Seaweed (Bahan Ekstraksi Agar)",
+      kategori: "Bahan Baku Kering",
+      harga: 35000,
+      hargaCoret: 42000,
+      badge: "Pabrik Agar",
+      rating: "4.9",
+      terjual: "5 Ton+",
+      satuan: "per Kg",
+      foto: "https://images.unsplash.com/photo-1509114397022-ed747cca3f65?w=600&auto=format&fit=crop&q=80",
+      deskripsi: "Rumput laut tambak Gracilaria murni. Sumber utama pembuatan tepung agar-agar industri makanan dan farmasi.",
+      spesifikasi: ["Kadar Air: 18% - 22%", "Bersih dari Lumpur/Pasir", "Kekuatan Gel Tinggi", "Grade: Industrial Food"]
+    },
+    {
+      id: 3,
+      nama: "Tepung Rumput Laut / Pure Agar Powder 100 Mesh",
+      kategori: "Tepung & Olahan",
+      harga: 85000,
+      hargaCoret: 100000,
+      badge: "Food Grade",
+      rating: "5.0",
+      terjual: "1.500 Kg",
+      satuan: "per Kg",
+      foto: "https://images.unsplash.com/photo-1586201375761-83865001e31c?w=600&auto=format&fit=crop&q=80",
+      deskripsi: "Tepung agar-agar murni tanpa pewarna dan pengawet buatan. Halus 100 mesh, mudah larut untuk bakery, jelly, dan dessert.",
+      spesifikasi: ["Mesh: 100 Mesh Fine Powder", "Sertifikasi: Halal MUI & COA", "Aroma: Netral", "Kemasan: Alumfoil Bag 1kg"]
+    },
+    {
+      id: 4,
+      nama: "Pupuk Organik Cair (POC) Ekstrak Rumput Laut 1 Liter",
+      kategori: "Pupuk & Olahan",
+      harga: 45000,
+      hargaCoret: 60000,
+      badge: "Pertanian Organik",
+      rating: "4.8",
+      terjual: "3.400 Botol",
+      satuan: "per Botol (1L)",
+      foto: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600&auto=format&fit=crop&q=80",
+      deskripsi: "Nutrisi pupuk cair dari fermentasi rumput laut kaya hormon Auxin, Sitokinin, dan Giberelin untuk mempercepat pembungaan dan pembuahan tanaman.",
+      spesifikasi: ["Volume: 1000 ml", "Kandungan: Ekstrak Phycocolloid & Unsur Hara Mikro", "Dosis: 2-5ml / Liter Air"]
+    },
+    {
+      id: 5,
+      nama: "Crispy Seaweed Snack (Nori Rumput Laut Panggang 50g)",
+      kategori: "Snack & Konsumsi",
+      harga: 28000,
+      hargaCoret: 35000,
+      badge: "Siap Makan",
+      rating: "4.9",
+      terjual: "4.200 Pack",
+      satuan: "per Pack (50g)",
+      foto: "https://images.unsplash.com/photo-1607301406259-dfb186e15de8?w=600&auto=format&fit=crop&q=80",
+      deskripsi: "Camilan rumput laut panggang renyah dengan taburan bumbu gurih alami. Cocok untuk snack sehat keluarga atau topping makanan.",
+      spesifikasi: ["Berat Bersih: 50 gram", "Varian: Original / BBQ / Pedas", "BPOM & Halal Registered"]
+    }
+  ];
+
+  const kategoriList = ["Semua Produk", "Bahan Baku Kering", "Tepung & Olahan", "Pupuk & Olahan", "Snack & Konsumsi"];
+  let kategoriAktif = "Semua Produk";
+  const keranjang = {};
+
+  const faqs = [
+    {
+      q: "Berapa minimal order (MOQ) untuk pembelian rumput laut kering?",
+      a: "Untuk eceran minimal 1 kg. Sedangkan untuk harga khusus B2B / Grosir tonase, minimal pembelian mulai dari 500 kg - 1 Ton."
+    },
+    {
+      q: "Apakah kadar air dan kebersihan rumput laut dijamin sesuai spesifikasi?",
+      a: "Ya. Setiap partai pengiriman rumput laut kering disortir ulang untuk menjamin kadar air (Moisture Content) maksimal 35% dan bebas dari kotoran pasir berlebih."
+    },
+    {
+      q: "Bagaimana sistem pengiriman untuk luar pulau / ekspor?",
+      a: "Kami bekerja sama dengan ekspedisi truk terpercaya, Dacota Cargo, JTR, hingga pengiriman kontainer 20ft / 40ft (FOB/CIF) dari Pelabuhan Surabaya & Makassar."
+    },
+    {
+      q: "Apakah bisa menerbitkan dokumen Sertifikat COA / Halal?",
+      a: "Bisa. Untuk pembelian skala industri B2B, kami dapat menyertakan Certificate of Analysis (COA) hasil uji lab."
+    }
+  ];
+
+  const rupiah = (n) => "Rp" + n.toLocaleString("id-ID");
+
+  // Render Kategori Chips
+  function renderKategori() {
+    const container = document.getElementById("category-chips");
+    container.innerHTML = kategoriList.map(kat => {
+      const isSelected = kat === kategoriAktif;
+      return `
+        <button onclick="setKategori('${kat}')" 
+                class="px-4 py-2 rounded-xl text-xs font-semibold whitespace-nowrap transition-all ${
+                  isSelected 
+                    ? 'bg-gradient-to-r from-seaweed-500 to-tealSea-500 text-white font-bold shadow-lg shadow-seaweed-500/30' 
+                    : 'bg-ocean-950/80 text-gray-300 hover:bg-ocean-800 border border-ocean-700'
+                }">
+          ${kat}
+        </button>
+      `;
+    }).join("");
+  }
+
+  function setKategori(kat) {
+    kategoriAktif = kat;
+    renderKategori();
+    document.getElementById("catalog-title").textContent = kat === "Semua Produk" ? "Pilihan Rumput Laut & Turunannya" : "Kategori: " + kat;
+    tampilkanProduk();
+  }
+
+  // Render Products Grid
+  function tampilkanProduk() {
+    const container = document.getElementById("daftar-produk");
+    const keyword = (document.getElementById("search-input").value || document.getElementById("search-input-mobile").value || "").toLowerCase();
+
+    const filtered = produk.filter(p => {
+      const matchKategori = kategoriAktif === "Semua Produk" || p.kategori === kategoriAktif;
+      const matchKeyword = p.nama.toLowerCase().includes(keyword) || p.deskripsi.toLowerCase().includes(keyword);
+      return matchKategori && matchKeyword;
+    });
+
+    document.getElementById("product-count").textContent = `Menampilkan ${filtered.length} pilihan rumput laut`;
+
+    if (filtered.length === 0) {
+      container.innerHTML = `
+        <div class="col-span-full py-16 text-center text-gray-400">
+          <i class="fa-solid fa-water text-4xl mb-3 opacity-30 text-seaweed-400"></i>
+          <p class="font-semibold text-sm text-white">Produk tidak ditemukan</p>
+          <p class="text-xs text-gray-400 mt-1">Coba gunakan kata kunci pencarian yang lain.</p>
+        </div>
+      `;
+      return;
+    }
+
+    container.innerHTML = filtered.map(p => {
+      const qtyInCart = keranjang[p.id] || 0;
+
+      return `
+        <div class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between group transition-all duration-300">
+          
+          <!-- Image -->
+          <div class="relative aspect-video overflow-hidden bg-ocean-950 cursor-pointer" onclick="bukaDetail(${p.id})">
+            <img src="${p.foto}" alt="${p.nama}" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+            <span class="absolute top-2.5 left-2.5 bg-ocean-950/80 backdrop-blur-md text-seaweed-400 font-extrabold text-[10px] px-2.5 py-1 rounded-lg border border-seaweed-500/30">
+              ${p.badge}
+            </span>
+            <div class="absolute bottom-2.5 left-2.5 right-2.5 flex items-center justify-between text-[10px] text-gray-300 bg-ocean-950/70 backdrop-blur-md px-2.5 py-1 rounded-lg">
+              <span class="text-amber-400 font-bold"><i class="fa-solid fa-star"></i> ${p.rating}</span>
+              <span>Terjual ${p.terjual}</span>
+            </div>
+          </div>
+
+          <!-- Content -->
+          <div class="p-4 flex flex-col flex-1 justify-between gap-3">
+            <div>
+              <span class="text-[10px] font-bold text-tealSea-400 uppercase tracking-wider">${p.kategori}</span>
+              <h3 onclick="bukaDetail(${p.id})" class="font-bold text-white text-xs sm:text-sm line-clamp-2 mt-1 cursor-pointer hover:text-seaweed-400 transition leading-snug">
+                ${p.nama}
+              </h3>
+            </div>
+
+            <div>
+              <div class="flex items-baseline gap-1.5 mb-3">
+                <span class="font-extrabold text-seaweed-400 text-base">${rupiah(p.harga)}</span>
+                <span class="text-[10px] text-gray-400">${p.satuan}</span>
+              </div>
+
+              ${qtyInCart === 0 ? `
+                <button onclick="ubah(${p.id}, 1)" class="w-full py-2 px-3 bg-ocean-950 hover:bg-seaweed-600 text-white border border-seaweed-500/40 font-bold text-xs rounded-xl transition flex items-center justify-center gap-1.5 active:scale-95">
+                  <i class="fa-solid fa-plus text-[10px]"></i>
+                  <span>Tambah Keranjang</span>
+                </button>
+              ` : `
+                <div class="flex items-center justify-between bg-seaweed-600 text-white rounded-xl p-1 shadow-md">
+                  <button onclick="ubah(${p.id}, -1)" class="w-7 h-7 rounded-lg bg-seaweed-700 flex items-center justify-center text-xs font-bold transition">-</button>
+                  <span class="font-extrabold text-xs px-2">${qtyInCart} di keranjang</span>
+                  <button onclick="ubah(${p.id}, 1)" class="w-7 h-7 rounded-lg bg-seaweed-700 flex items-center justify-center text-xs font-bold transition">+</button>
+                </div>
+              `}
+            </div>
+
+          </div>
+
+        </div>
+      `;
+    }).join("");
+  }
+
+  function filterProduk() { tampilkanProduk(); }
+  function filterProdukMobile() { tampilkanProduk(); }
+
+  // Cart Functions
+  function ubah(id, delta) {
+    keranjang[id] = (keranjang[id] || 0) + delta;
+    if (keranjang[id] <= 0) delete keranjang[id];
+    
+    tampilkanProduk();
+    tampilkanKeranjang();
+
+    if (delta > 0) {
+      const p = produk.find(item => item.id === id);
+      showToast(`${p.nama} ditambahkan!`);
+    }
+  }
+
+  function tampilkanKeranjang() {
+    const itemIds = Object.keys(keranjang);
+    let totalHarga = 0;
+    let totalCount = 0;
+
+    itemIds.forEach(id => {
+      const count = keranjang[id];
+      const p = produk.find(item => item.id == id);
+      if (p) {
+        totalHarga += p.harga * count;
+        totalCount += count;
+      }
+    });
+
+    document.getElementById("cart-badge").textContent = totalCount;
+    document.getElementById("drawer-item-count").textContent = `${totalCount} item dipilih`;
+    document.getElementById("drawer-total").textContent = rupiah(totalHarga);
+
+    document.getElementById("mobile-bar-badge").textContent = totalCount;
+    document.getElementById("mobile-bar-total").textContent = rupiah(totalHarga);
+
+    const mobileBar = document.getElementById("mobile-cart-bar");
+    if (totalCount > 0) {
+      mobileBar.classList.remove("translate-y-full");
+    } else {
+      mobileBar.classList.add("translate-y-full");
+    }
+
+    const container = document.getElementById("isi-keranjang");
+    if (itemIds.length === 0) {
+      container.innerHTML = `
+        <div class="text-center py-10 text-gray-400">
+          <i class="fa-solid fa-cart-flatbed text-3xl mb-2 opacity-30 text-seaweed-400"></i>
+          <p class="text-xs font-semibold">Keranjang Anda masih kosong</p>
+        </div>
+      `;
+      return;
+    }
+
+    container.innerHTML = itemIds.map(id => {
+      const p = produk.find(item => item.id == id);
+      const qty = keranjang[id];
+      const subtotal = p.harga * qty;
+
+      return `
+        <div class="flex items-center gap-3 p-2.5 bg-ocean-950 rounded-xl border border-ocean-800">
+          <img src="${p.foto}" class="w-12 h-12 object-cover rounded-lg">
+          <div class="flex-1 min-w-0">
+            <h5 class="font-bold text-xs text-white truncate">${p.nama}</h5>
+            <div class="text-[11px] text-gray-400">${rupiah(p.harga)} x ${qty}</div>
+            <div class="font-extrabold text-xs text-seaweed-400 mt-0.5">${rupiah(subtotal)}</div>
+          </div>
+          <div class="flex items-center gap-1.5 bg-ocean-900 border border-ocean-700 rounded-lg p-1">
+            <button onclick="ubah(${p.id}, -1)" class="w-5 h-5 flex items-center justify-center text-xs font-bold text-gray-300 hover:bg-ocean-800 rounded">-</button>
+            <span class="text-xs font-bold w-4 text-center text-white">${qty}</span>
+            <button onclick="ubah(${p.id}, 1)" class="w-5 h-5 flex items-center justify-center text-xs font-bold text-gray-300 hover:bg-ocean-800 rounded">+</button>
+          </div>
+        </div>
+      `;
+    }).join("");
+  }
+
+  function toggleCartDrawer() {
+    const drawer = document.getElementById("cart-drawer");
+    const backdrop = document.getElementById("cart-backdrop");
+    const isOpen = !drawer.classList.contains("translate-x-full");
+
+    if (isOpen) {
+      drawer.classList.add("translate-x-full");
+      backdrop.classList.add("opacity-0", "pointer-events-none");
+    } else {
+      drawer.classList.remove("translate-x-full");
+      backdrop.classList.remove("opacity-0", "pointer-events-none");
+    }
+  }
+
+  // Open Product Detail Modal
+  function bukaDetail(id) {
+    const p = produk.find(item => item.id === id);
+    const modal = document.getElementById("modal-detail");
+    const content = document.getElementById("modal-detail-content");
+
+    content.innerHTML = `
+      <div class="p-4 bg-ocean-950 flex items-center justify-between border-b border-ocean-800">
+        <span class="text-xs font-bold text-seaweed-400 uppercase tracking-wider">${p.kategori}</span>
+        <button onclick="tutupDetail()" class="text-gray-400 hover:text-white">
+          <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+      </div>
+      <div class="p-6 overflow-y-auto space-y-4">
+        <div class="flex flex-col sm:flex-row gap-6">
+          <img src="${p.foto}" class="w-full sm:w-1/2 aspect-video object-cover rounded-2xl border border-ocean-800">
+          <div class="flex-1 space-y-3">
+            <h3 class="font-extrabold text-white text-base sm:text-lg">${p.nama}</h3>
+            <div class="flex items-center gap-2 text-xs">
+              <span class="text-amber-400 font-bold"><i class="fa-solid fa-star"></i> ${p.rating}</span>
+              <span class="text-gray-500">•</span>
+              <span class="text-gray-400">Terjual ${p.terjual}</span>
+            </div>
+            <div class="flex items-baseline gap-2">
+              <span class="text-xl font-extrabold text-seaweed-400">${rupiah(p.harga)}</span>
+              <span class="text-xs text-gray-400">${p.satuan}</span>
+            </div>
+            <p class="text-xs text-gray-300 leading-relaxed">${p.deskripsi}</p>
+            <div class="bg-ocean-950 p-3 rounded-xl border border-ocean-800">
+              <h5 class="text-[11px] font-bold text-tealSea-400 uppercase mb-2">Spesifikasi Detail:</h5>
+              <ul class="text-[11px] text-gray-300 space-y-1 list-disc list-inside">
+                ${p.spesifikasi.map(s => `<li>${s}</li>`).join("")}
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="p-4 bg-ocean-950 border-t border-ocean-800 flex gap-3">
+        <button onclick="ubah(${p.id}, 1); tutupDetail(); toggleCartDrawer();" class="w-full py-3 bg-gradient-to-r from-seaweed-500 to-tealSea-500 text-white font-extrabold text-xs rounded-xl shadow-lg hover:from-seaweed-400 transition">
+          Tambah & Beli via WhatsApp
+        </button>
+      </div>
+    `;
+
+    modal.classList.remove("opacity-0", "pointer-events-none");
+    content.classList.remove("scale-95");
+    content.classList.add("scale-100");
+  }
+
+  function tutupDetail() {
+    const modal = document.getElementById("modal-detail");
+    const content = document.getElementById("modal-detail-content");
+    modal.classList.add("opacity-0", "pointer-events-none");
+    content.classList.remove("scale-100");
+    content.classList.add("scale-95");
+  }
+
+  // B2B Calculator Logic
+  function hitungB2B() {
+    const hargaPerKg = parseFloat(document.getElementById("calc-produk").value);
+    const qty = parseFloat(document.getElementById("calc-qty").value) || 0;
+    
+    let diskonPercent = 0;
+    if (qty >= 5000) diskonPercent = 0.15; // 15% untuk > 5 Ton
+    else if (qty >= 1000) diskonPercent = 0.10; // 10% untuk > 1 Ton
+    else if (qty >= 500) diskonPercent = 0.05; // 5%
+
+    const totalKasar = hargaPerKg * qty;
+    const totalAkhir = totalKasar * (1 - diskonPercent);
+
+    document.getElementById("calc-diskon").textContent = `Diskon ${(diskonPercent * 100)}% (Tonase)`;
+    document.getElementById("calc-total").textContent = rupiah(totalAkhir);
+  }
+
+  function pesanB2BViaWA() {
+    const select = document.getElementById("calc-produk");
+    const namaProduk = select.options[select.selectedIndex].text;
+    const qty = document.getElementById("calc-qty").value;
+    const total = document.getElementById("calc-total").textContent;
+
+    const teks = `Halo JualRumputLaut.com, saya ingin konsultasi penawaran harga grosir B2B:\n\n• Produk: ${namaProduk}\n• Estimasi Tonase: ${qty} kg\n• Estimasi Total: ${total}\n\nMohon informasi ketersediaan stok & pengiriman armada kargo.`;
+    
+    window.open("https://wa.me/" + NOMOR_WA + "?text=" + encodeURIComponent(teks), "_blank");
+  }
+
+  // Render FAQs
+  function renderFAQ() {
+    const container = document.getElementById("faq-container");
+    container.innerHTML = faqs.map((f, i) => `
+      <div class="glass-card rounded-xl overflow-hidden">
+        <button onclick="toggleFAQ(${i})" class="w-full p-4 text-left flex items-center justify-between text-xs font-bold text-white hover:text-seaweed-400 transition">
+          <span>${f.q}</span>
+          <i class="fa-solid fa-chevron-down text-seaweed-400 transition-transform duration-200" id="faq-icon-${i}"></i>
+        </button>
+        <div class="px-4 pb-4 text-xs text-gray-400 hidden" id="faq-ans-${i}">
+          ${f.a}
+        </div>
+      </div>
+    `).join("");
+  }
+
+  function toggleFAQ(i) {
+    const ans = document.getElementById(`faq-ans-${i}`);
+    const icon = document.getElementById(`faq-icon-${i}`);
+    ans.classList.toggle("hidden");
+    icon.classList.toggle("rotate-180");
+  }
+
+  // WhatsApp Form Checkout Trigger
+  function pesanWA() {
+    const itemIds = Object.keys(keranjang);
+    const nama = document.getElementById("nama").value.trim();
+    const telepon = document.getElementById("telepon").value.trim();
+    const jenisPempesan = document.getElementById("jenis-pembeli").value;
+    const alamat = document.getElementById("alamat").value.trim();
+    const kurir = document.getElementById("metode-pengiriman").value;
+
+    if (itemIds.length === 0) {
+      showToast("Keranjang belanja masih kosong!");
+      return;
+    }
+    if (!nama) {
+      alert("Mohon isi Nama Pemesan / Perusahaan Anda.");
+      document.getElementById("nama").focus();
+      return;
+    }
+    if (!telepon) {
+      alert("Mohon isi Nomor WhatsApp Aktif Anda.");
+      document.getElementById("telepon").focus();
+      return;
+    }
+    if (!alamat) {
+      alert("Mohon isi Alamat Pengiriman Lengkap.");
+      document.getElementById("alamat").focus();
+      return;
+    }
+
+    let total = 0;
+    let teks = "Assalamu'alaikum / Halo JualRumputLaut.com, saya mau pemesanan rumput laut berikut:\n\n";
+    teks += "🌿 *DETAIL ITEM PESANAN:*\n";
+
+    itemIds.forEach((id, no) => {
+      const p = produk.find(item => item.id == id);
+      const qty = keranjang[id];
+      const subtotal = p.harga * qty;
+      total += subtotal;
+      teks += `${no + 1}. ${p.nama}\n   Jumlah: ${qty} (${p.satuan}) x ${rupiah(p.harga)} = *${rupiah(subtotal)}*\n`;
+    });
+
+    teks += `\n💰 *TOTAL NOMINAL:* ${rupiah(total)}\n`;
+    teks += `------------------------------------\n`;
+    teks += `📋 *DATA PEMESAN:*\n`;
+    teks += `• Nama / Perusahaan: ${nama}\n`;
+    teks += `• No. WhatsApp: ${telepon}\n`;
+    teks += `• Kategori Pembeli: ${jenisPempesan}\n`;
+    teks += `• Alamat Tujuan: ${alamat}\n`;
+    teks += `• Opsi Ekspedisi: ${kurir}\n\n`;
+    teks += `Mohon info total biaya beserta ongkos kirim ke alamat saya. Terima kasih!`;
+
+    const urlWA = "https://wa.me/" + NOMOR_WA + "?text=" + encodeURIComponent(teks);
+    window.open(urlWA, "_blank");
+  }
+
+  function showToast(msg) {
+    const toast = document.getElementById("toast");
+    document.getElementById("toast-message").textContent = msg;
+    toast.classList.remove("translate-y-20", "opacity-0");
+    setTimeout(() => {
+      toast.classList.add("translate-y-20", "opacity-0");
+    }, 2500);
+  }
+
+  window.onload = function() {
+    renderKategori();
+    tampilkanProduk();
+    tampilkanKeranjang();
+    hitungB2B();
+    renderFAQ();
+  };
+</script>
+</body>
+</html>
